@@ -1,11 +1,11 @@
 use core::cell::UnsafeCell;
+use core::hint::unlikely;
 use core::marker::PhantomData;
 use core::mem;
 use core::mem::MaybeUninit;
 use core::ops;
 use core::sync::atomic::AtomicU32;
 use core::sync::atomic::Ordering;
-use core::hint::unlikely;
 use syscall::error::*;
 
 #[derive(Debug, Eq, PartialEq)]
