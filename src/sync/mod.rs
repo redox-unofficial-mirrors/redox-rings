@@ -1,4 +1,4 @@
-use crate::raw::{RawConsumer, RawProducer, RingPopError, RingPushError, INDEX_MASK, WAITING_BIT};
+use crate::raw::{INDEX_MASK, RawConsumer, RawProducer, RingPopError, RingPushError, WAITING_BIT};
 use core::ops::{Deref, DerefMut};
 use core::sync::atomic::Ordering;
 use syscall::data::TimeSpec;

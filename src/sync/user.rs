@@ -7,7 +7,6 @@ use crate::user::{DEFAULT_QUEUE_LEN, HEADER_MMAP_OFFSET};
 use libredox::error::{Error, Result};
 use libredox::flag::{O_CLOEXEC, O_CREAT, O_EXCL, O_RDWR};
 use std::fmt;
-use std::mem;
 use std::num::NonZeroU32;
 use std::ptr::NonNull;
 use std::sync::atomic::AtomicU32;

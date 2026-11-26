@@ -5,7 +5,7 @@ use core::sync::atomic::Ordering;
 use syscall::error::*;
 
 use crate::raw::{
-    BrokenRing, CachePadded, FixedParameters, RingInitError, RingOverflow, INDEX_MASK, WAITING_BIT,
+    BrokenRing, CachePadded, FixedParameters, INDEX_MASK, RingInitError, RingOverflow, WAITING_BIT,
 };
 
 /// The errors that may occur when pushing to the back of a ring.
